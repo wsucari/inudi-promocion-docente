@@ -1,0 +1,958 @@
+{
+  "code": "RR-2989-2025-R-UNA-ANEXO2-v1",
+  "name": "RR 2989-2025-R-UNA — Anexo 2",
+  "approved": "2025-10-09",
+  "source": "Páginas impresas 12–15, PDF páginas 13–16",
+  "criteria": [
+    {
+      "id": 1,
+      "label": "Grados y títulos",
+      "cap": 20
+    },
+    {
+      "id": 2,
+      "label": "Carga académica lectiva",
+      "cap": 6
+    },
+    {
+      "id": 3,
+      "label": "Actualizaciones y capacitaciones",
+      "cap": 8
+    },
+    {
+      "id": 4,
+      "label": "Acreditación y licenciamiento",
+      "cap": 3
+    },
+    {
+      "id": 5,
+      "label": "Evaluación de desempeño docente",
+      "cap": 5
+    },
+    {
+      "id": 6,
+      "label": "Gestión universitaria",
+      "cap": 6
+    },
+    {
+      "id": 7,
+      "label": "Proyección social y extensión cultural",
+      "cap": 6
+    },
+    {
+      "id": 8,
+      "label": "Producción intelectual para la enseñanza",
+      "cap": 15
+    },
+    {
+      "id": 9,
+      "label": "Investigación, producción científica y tecnológica",
+      "cap": 15
+    },
+    {
+      "id": 10,
+      "label": "Jurado, dirección y asesoría de tesis",
+      "cap": 7
+    },
+    {
+      "id": 11,
+      "label": "Manejo de software especializado",
+      "cap": 2
+    },
+    {
+      "id": 12,
+      "label": "Idiomas",
+      "cap": 3
+    },
+    {
+      "id": 13,
+      "label": "Apoyo al estudiante",
+      "cap": 2
+    },
+    {
+      "id": 14,
+      "label": "Reconocimiento de méritos",
+      "cap": 2
+    }
+  ],
+  "rules": [
+    {
+      "c": 1,
+      "id": "1a",
+      "label": "Título profesional",
+      "rate": 10,
+      "unit": "documento",
+      "max": 1,
+      "proof": "Título y certificado de habilidad cuando corresponda."
+    },
+    {
+      "c": 1,
+      "id": "1b",
+      "label": "Título de segunda especialidad profesional",
+      "rate": 3,
+      "unit": "documento",
+      "proof": "Título de segunda especialidad."
+    },
+    {
+      "c": 1,
+      "id": "1c",
+      "label": "Especialidad médica (*)",
+      "rate": 5,
+      "unit": "documento",
+      "group": "degree",
+      "proof": "Registro Nacional de Especialista."
+    },
+    {
+      "c": 1,
+      "id": "1d",
+      "label": "Maestría (un año) (*)",
+      "rate": 3,
+      "unit": "documento",
+      "group": "degree",
+      "proof": "Grado y duración acreditada."
+    },
+    {
+      "c": 1,
+      "id": "1e",
+      "label": "Maestría (dos años) (*)",
+      "rate": 6,
+      "unit": "documento",
+      "group": "degree",
+      "proof": "Grado y duración acreditada."
+    },
+    {
+      "c": 1,
+      "id": "1f",
+      "label": "Doctor o PhD (*)",
+      "rate": 10,
+      "unit": "documento",
+      "group": "degree",
+      "proof": "Grado académico."
+    },
+    {
+      "c": 2,
+      "id": "2a",
+      "label": "Exceso promedio de carga lectiva",
+      "rate": 0,
+      "unit": "documento",
+      "formula": "load",
+      "max": 1,
+      "proof": "Resolución decanal o constancia del Departamento que acredite C y Cmin durante la categoría; regla especial de 14 h cuando corresponda."
+    },
+    {
+      "c": 3,
+      "id": "3a",
+      "label": "Curso con créditos académicos",
+      "rate": 0.25,
+      "unit": "créditos",
+      "max": 10,
+      "parallel": true,
+      "bonus": "top1000_05",
+      "proof": "Créditos explícitos (1 crédito = 16 h académicas); no considerar tiempos paralelos."
+    },
+    {
+      "c": 3,
+      "id": "3b",
+      "label": "Curso presencial de un mes a más",
+      "rate": 1,
+      "unit": "documento",
+      "max": 3,
+      "parallel": true,
+      "bonus": "top1000_05",
+      "proof": "Certificado con modalidad y periodo; no tiempos paralelos. Para cursos, duración mínima de un mes."
+    },
+    {
+      "c": 3,
+      "id": "3c",
+      "label": "Curso virtual de un mes a más",
+      "rate": 0.8,
+      "unit": "documento",
+      "max": 3,
+      "parallel": true,
+      "bonus": "top1000_05",
+      "proof": "Certificado con modalidad y periodo; no tiempos paralelos. Para cursos, duración mínima de un mes."
+    },
+    {
+      "c": 3,
+      "id": "3d",
+      "label": "Diplomado de posgrado",
+      "rate": 1.5,
+      "unit": "documento",
+      "max": 3,
+      "parallel": true,
+      "bonus": "top1000_05",
+      "proof": "Certificado con modalidad y periodo; no tiempos paralelos. Para cursos, duración mínima de un mes."
+    },
+    {
+      "c": 3,
+      "id": "3e",
+      "label": "Diplomado presencial",
+      "rate": 1,
+      "unit": "documento",
+      "max": 3,
+      "parallel": true,
+      "bonus": "top1000_05",
+      "proof": "Certificado con modalidad y periodo; no tiempos paralelos. Para cursos, duración mínima de un mes."
+    },
+    {
+      "c": 3,
+      "id": "3f",
+      "label": "Diplomado virtual",
+      "rate": 0.5,
+      "unit": "documento",
+      "max": 3,
+      "parallel": true,
+      "bonus": "top1000_05",
+      "proof": "Certificado con modalidad y periodo; no tiempos paralelos. Para cursos, duración mínima de un mes."
+    },
+    {
+      "c": 3,
+      "id": "3g",
+      "label": "Estudios de segunda especialización",
+      "rate": 1,
+      "unit": "semestres concluidos",
+      "bonus": "top1000_05"
+    },
+    {
+      "c": 3,
+      "id": "3h",
+      "label": "Estudios de especialización médica",
+      "rate": 1,
+      "unit": "semestres concluidos",
+      "bonus": "top1000_05"
+    },
+    {
+      "c": 3,
+      "id": "3i",
+      "label": "Segundo título profesional afín",
+      "rate": 2,
+      "unit": "documento",
+      "bonus": "top1000_05"
+    },
+    {
+      "c": 3,
+      "id": "3j",
+      "label": "Estudios de segunda maestría en la especialidad",
+      "rate": 0.5,
+      "unit": "semestres concluidos",
+      "bonus": "top1000_05"
+    },
+    {
+      "c": 3,
+      "id": "3k",
+      "label": "Estudios de doctorado",
+      "rate": 1,
+      "unit": "semestres concluidos",
+      "bonus": "top1000_05"
+    },
+    {
+      "c": 3,
+      "id": "3l",
+      "label": "Estancia de investigación posdoctoral",
+      "rate": 2,
+      "unit": "años",
+      "bonus": "top1000_05",
+      "proof": "Estancia y proyecto de investigación."
+    },
+    {
+      "c": 3,
+      "id": "3m",
+      "label": "Pasantía en otra universidad",
+      "rate": 1,
+      "unit": "meses",
+      "bonus": "top1000_05",
+      "proof": "Constancia con duración efectiva."
+    },
+    {
+      "c": 4,
+      "id": "4a",
+      "label": "Presidente de comité",
+      "rate": 1,
+      "unit": "años",
+      "bonus": "accredit",
+      "proof": "Informe o resolución de cumplimiento; acreditar logro si solicita +1."
+    },
+    {
+      "c": 4,
+      "id": "4b",
+      "label": "Miembro de comité",
+      "rate": 0.7,
+      "unit": "años",
+      "bonus": "accredit",
+      "proof": "Informe o resolución de cumplimiento; acreditar logro si solicita +1."
+    },
+    {
+      "c": 4,
+      "id": "4c",
+      "label": "Miembro de subcomisión",
+      "rate": 0.5,
+      "unit": "años",
+      "bonus": "accredit",
+      "proof": "Informe o resolución de cumplimiento; acreditar logro si solicita +1."
+    },
+    {
+      "c": 5,
+      "id": "5a",
+      "label": "Promedio de desempeño docente",
+      "rate": 0,
+      "unit": "documento",
+      "formula": "performance",
+      "max": 1,
+      "proof": "Calificación promedio D de autoridades y estudiantes durante la categoría."
+    },
+    {
+      "c": 6,
+      "id": "6a",
+      "label": "Director de vicerrectorado",
+      "rate": 1.5,
+      "unit": "años",
+      "proof": "Informe o resolución de cumplimiento; acreditar tiempo efectivo."
+    },
+    {
+      "c": 6,
+      "id": "6b",
+      "label": "Jefe de oficina, director de departamento o escuela",
+      "rate": 1.25,
+      "unit": "años",
+      "proof": "Informe o resolución de cumplimiento; acreditar tiempo efectivo."
+    },
+    {
+      "c": 6,
+      "id": "6c",
+      "label": "Responsable de órgano de apoyo/ejecución o coordinación (lista del Anexo 2)",
+      "rate": 1,
+      "unit": "años",
+      "proof": "Informe o resolución de cumplimiento; acreditar tiempo efectivo."
+    },
+    {
+      "c": 6,
+      "id": "6d",
+      "label": "Miembro de Asamblea Universitaria o Consejo de Facultad",
+      "rate": 0.8,
+      "unit": "años",
+      "proof": "Informe o resolución de cumplimiento; acreditar tiempo efectivo."
+    },
+    {
+      "c": 6,
+      "id": "6e",
+      "label": "Miembro de comisión de órgano de gobierno, rectorado, vicerrectorado, decanato o posgrado",
+      "rate": 0.5,
+      "unit": "documento",
+      "proof": "Informe o resolución de cumplimiento."
+    },
+    {
+      "c": 7,
+      "id": "7.1a",
+      "label": "Expositor — Congreso/convención",
+      "rate": 1.5,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.1b",
+      "label": "Expositor — Fórum/simposio",
+      "rate": 1,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.1c",
+      "label": "Expositor — Seminario",
+      "rate": 0.8,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.1d",
+      "label": "Expositor — Curso taller",
+      "rate": 0.7,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.1e",
+      "label": "Expositor — Charla",
+      "rate": 0.25,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.2a",
+      "label": "Organizador — Congreso/convención",
+      "rate": 1,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.2b",
+      "label": "Organizador — Fórum/simposio",
+      "rate": 0.8,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.2c",
+      "label": "Organizador — Seminario",
+      "rate": 0.5,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.2d",
+      "label": "Organizador — Curso taller",
+      "rate": 0.3,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.2e",
+      "label": "Organizador — Charla",
+      "rate": 0.2,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.3a",
+      "label": "Asistente — Congreso/convención",
+      "rate": 0.5,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.3b",
+      "label": "Asistente — Fórum",
+      "rate": 0.4,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.3c",
+      "label": "Asistente — Seminario",
+      "rate": 0.35,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.3d",
+      "label": "Asistente — Curso taller",
+      "rate": 0.25,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 7,
+      "id": "7.3e",
+      "label": "Asistente — Charla",
+      "rate": 0.15,
+      "unit": "documento",
+      "bonus": "event",
+      "proof": "Certificado del rol e institución elegible; no reutilizar curso taller del criterio 3."
+    },
+    {
+      "c": 8,
+      "id": "8a",
+      "label": "Libro universitario basado en investigación",
+      "rate": 5,
+      "unit": "documento",
+      "co": 3,
+      "bonus": "publisher",
+      "proof": "ISBN O depósito legal; autoría acreditada; especialidad."
+    },
+    {
+      "c": 8,
+      "id": "8b",
+      "label": "Texto universitario basado en actividad académica",
+      "rate": 4,
+      "unit": "documento",
+      "co": 2,
+      "bonus": "publisher",
+      "proof": "ISBN O depósito legal; autoría acreditada; especialidad."
+    },
+    {
+      "c": 8,
+      "id": "8c",
+      "label": "Traducción de libro",
+      "rate": 3,
+      "unit": "documento",
+      "co": 1,
+      "bonus": "publisher",
+      "proof": "ISBN O depósito legal; autoría acreditada; especialidad."
+    },
+    {
+      "c": 8,
+      "id": "8d",
+      "label": "Capítulo de libro",
+      "rate": 2,
+      "unit": "documento",
+      "co": 1.5,
+      "bonus": "publisher",
+      "proof": "ISBN O depósito legal; autoría acreditada; especialidad."
+    },
+    {
+      "c": 8,
+      "id": "8e",
+      "label": "Obra literaria",
+      "rate": 1.5,
+      "unit": "documento",
+      "co": 1,
+      "bonus": "publisher",
+      "proof": "ISBN Y depósito legal; autoría acreditada."
+    },
+    {
+      "c": 8,
+      "id": "8f",
+      "label": "Manual de prácticas de laboratorio",
+      "rate": 1,
+      "unit": "documento",
+      "bonus": "publisher",
+      "proof": "Visto bueno del decano o director de Escuela Profesional."
+    },
+    {
+      "c": 8,
+      "id": "8g",
+      "label": "Guía o manual de enseñanza",
+      "rate": 1,
+      "unit": "documento",
+      "bonus": "publisher",
+      "proof": "Visto bueno del decano o director de Escuela Profesional."
+    },
+    {
+      "c": 8,
+      "id": "8h",
+      "label": "Monografía",
+      "rate": 0.5,
+      "unit": "documento",
+      "bonus": "publisher",
+      "proof": "Monografía en especialidad."
+    },
+    {
+      "c": 9,
+      "id": "9.1b",
+      "label": "Artículo científico publicado",
+      "rate": 4,
+      "unit": "documento",
+      "co": 3,
+      "bonus": "index",
+      "proof": "Publicación o aceptación oficial; congresos de instituciones acreditadas y reconocidas; indexación verificable."
+    },
+    {
+      "c": 9,
+      "id": "9.1c",
+      "label": "Artículo científico aceptado para publicación",
+      "rate": 2,
+      "unit": "documento",
+      "co": 1,
+      "bonus": "index",
+      "proof": "Publicación o aceptación oficial; congresos de instituciones acreditadas y reconocidas; indexación verificable."
+    },
+    {
+      "c": 9,
+      "id": "9.1d",
+      "label": "Artículo aceptado para congreso nacional",
+      "rate": 1.5,
+      "unit": "documento",
+      "co": 1,
+      "bonus": "index",
+      "proof": "Publicación o aceptación oficial; congresos de instituciones acreditadas y reconocidas; indexación verificable."
+    },
+    {
+      "c": 9,
+      "id": "9.1e",
+      "label": "Artículo aceptado para congreso internacional",
+      "rate": 2.5,
+      "unit": "documento",
+      "co": 1.5,
+      "bonus": "index",
+      "proof": "Publicación o aceptación oficial; congresos de instituciones acreditadas y reconocidas; indexación verificable."
+    },
+    {
+      "c": 9,
+      "id": "9.2a",
+      "label": "Patente de invención",
+      "rate": 5,
+      "unit": "documento"
+    },
+    {
+      "c": 9,
+      "id": "9.2b",
+      "label": "Patente de modelo de utilidad",
+      "rate": 3,
+      "unit": "documento"
+    },
+    {
+      "c": 9,
+      "id": "9.2c",
+      "label": "Derecho de autor de software",
+      "rate": 1,
+      "unit": "documento",
+      "max": 2,
+      "proof": "Registro de derecho de autor en la especialidad."
+    },
+    {
+      "c": 9,
+      "id": "9.3a",
+      "label": "Informe final de investigación UNA Puno (FEDU)",
+      "rate": 1,
+      "unit": "documento"
+    },
+    {
+      "c": 9,
+      "id": "9.3b",
+      "label": "Informe final financiado por PROCIENCIA-CONCYTEC",
+      "rate": 2.5,
+      "unit": "documento"
+    },
+    {
+      "c": 9,
+      "id": "9.3c",
+      "label": "Informe de investigación con financiamiento nacional",
+      "rate": 2,
+      "unit": "documento"
+    },
+    {
+      "c": 9,
+      "id": "9.3d",
+      "label": "Informe de investigación con financiamiento internacional",
+      "rate": 2,
+      "unit": "documento"
+    },
+    {
+      "c": 9,
+      "id": "9.4a",
+      "label": "Editor de revista científica",
+      "rate": 2,
+      "unit": "documento",
+      "bonus": "journal",
+      "proof": "Constancia de función y, si corresponde, revista internacional indexada."
+    },
+    {
+      "c": 9,
+      "id": "9.4b",
+      "label": "Miembro de comité editorial o científico",
+      "rate": 1.5,
+      "unit": "documento",
+      "bonus": "journal",
+      "proof": "Constancia de función y, si corresponde, revista internacional indexada."
+    },
+    {
+      "c": 9,
+      "id": "9.4c",
+      "label": "Revisor par",
+      "rate": 0.5,
+      "unit": "documento",
+      "bonus": "journal",
+      "proof": "Constancia de función y, si corresponde, revista internacional indexada."
+    },
+    {
+      "c": 10,
+      "id": "10a",
+      "label": "Director o asesor de tesis de pregrado",
+      "rate": 0.75,
+      "unit": "documento",
+      "bonus": "thesis",
+      "proof": "Acta de sustentación o constancia PILAR."
+    },
+    {
+      "c": 10,
+      "id": "10b",
+      "label": "Jurado de tesis de pregrado",
+      "rate": 0.5,
+      "unit": "documento",
+      "bonus": "thesis",
+      "proof": "Acta de sustentación o constancia PILAR."
+    },
+    {
+      "c": 10,
+      "id": "10c",
+      "label": "Director o asesor de tesis de posgrado",
+      "rate": 1,
+      "unit": "documento",
+      "bonus": "thesis",
+      "proof": "Acta de sustentación o constancia PILAR."
+    },
+    {
+      "c": 10,
+      "id": "10d",
+      "label": "Jurado de tesis de posgrado",
+      "rate": 0.75,
+      "unit": "documento",
+      "bonus": "thesis",
+      "proof": "Acta de sustentación o constancia PILAR."
+    },
+    {
+      "c": 11,
+      "id": "11a",
+      "label": "Capacitación presencial en software especializado",
+      "rate": 0.5,
+      "unit": "documento",
+      "bonus": "top1000_025"
+    },
+    {
+      "c": 11,
+      "id": "11b",
+      "label": "Capacitación virtual en software especializado",
+      "rate": 0.25,
+      "unit": "documento",
+      "bonus": "top1000_025"
+    },
+    {
+      "c": 12,
+      "id": "12a",
+      "label": "Idioma básico",
+      "rate": 1,
+      "unit": "documento",
+      "group": "language",
+      "proof": "Certificado válido. No examen de suficiencia para optar grado. Identificar idioma."
+    },
+    {
+      "c": 12,
+      "id": "12b",
+      "label": "Idioma intermedio",
+      "rate": 2,
+      "unit": "documento",
+      "group": "language",
+      "proof": "Certificado válido. No examen de suficiencia para optar grado. Identificar idioma."
+    },
+    {
+      "c": 12,
+      "id": "12c",
+      "label": "Idioma avanzado",
+      "rate": 2.5,
+      "unit": "documento",
+      "group": "language",
+      "proof": "Certificado válido. No examen de suficiencia para optar grado. Identificar idioma."
+    },
+    {
+      "c": 12,
+      "id": "12d",
+      "label": "TOEFL o equivalente",
+      "rate": 3,
+      "unit": "documento",
+      "group": "language",
+      "proof": "Certificado válido. No examen de suficiencia para optar grado. Identificar idioma."
+    },
+    {
+      "c": 13,
+      "id": "13a",
+      "label": "Consejería estudiantil (tutoría)",
+      "rate": 0.25,
+      "unit": "semestres"
+    },
+    {
+      "c": 13,
+      "id": "13b",
+      "label": "Curso de nivelación para ingresantes",
+      "rate": 0.5,
+      "unit": "documento"
+    },
+    {
+      "c": 14,
+      "id": "14a",
+      "label": "Docente visitante en universidad extranjera (un semestre)",
+      "rate": 2,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14b",
+      "label": "Premio internacional en especialidad",
+      "rate": 2,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14c",
+      "label": "Premio nacional en especialidad",
+      "rate": 1,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14d",
+      "label": "Miembro de sociedad científica internacional",
+      "rate": 1,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14f",
+      "label": "Miembro de sociedad científica nacional",
+      "rate": 1,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14g",
+      "label": "Distinción académica y científica",
+      "rate": 1,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14h",
+      "label": "Resolución rectoral por apoyo académico, científico o cultural",
+      "rate": 0.5,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    },
+    {
+      "c": 14,
+      "id": "14i",
+      "label": "Resolución decanal por apoyo académico, científico o cultural",
+      "rate": 0.3,
+      "unit": "documento",
+      "proof": "Resolución, diploma de honor, constancia o reconocimiento institucional válido según el Anexo 2."
+    }
+  ],
+  "bonus": {
+    "top1000_05": [
+      [
+        "none",
+        "Sin bonificación",
+        0
+      ],
+      [
+        "yes",
+        "Universidad entre las primeras 1000 (acreditado)",
+        0.5
+      ]
+    ],
+    "top1000_025": [
+      [
+        "none",
+        "Sin bonificación",
+        0
+      ],
+      [
+        "yes",
+        "Universidad entre las primeras 1000 (acreditado)",
+        0.25
+      ]
+    ],
+    "accredit": [
+      [
+        "none",
+        "Sin logro acreditado",
+        0
+      ],
+      [
+        "yes",
+        "Comité/subcomisión logró acreditación",
+        1
+      ]
+    ],
+    "event": [
+      [
+        "none",
+        "Sin bonificación",
+        0
+      ],
+      [
+        "yes",
+        "Evento internacional/extranjero en universidad top 1000 (acreditado)",
+        0.5
+      ]
+    ],
+    "publisher": [
+      [
+        "none",
+        "Sin bonificación",
+        0
+      ],
+      [
+        "yes",
+        "Editorial internacional de prestigio según Anexo (acreditado)",
+        2
+      ]
+    ],
+    "index": [
+      [
+        "none",
+        "Sin bonificación",
+        0
+      ],
+      [
+        "scopus",
+        "Scopus",
+        2
+      ],
+      [
+        "wos",
+        "Web of Science",
+        2
+      ],
+      [
+        "scielo",
+        "SciELO",
+        1
+      ],
+      [
+        "latindex",
+        "Latindex",
+        1
+      ]
+    ],
+    "journal": [
+      [
+        "none",
+        "Sin bonificación",
+        0
+      ],
+      [
+        "yes",
+        "Revista internacional Scopus/WoS/SciELO",
+        2
+      ]
+    ],
+    "thesis": [
+      [
+        "none",
+        "UNA Puno",
+        0
+      ],
+      [
+        "national",
+        "Otra universidad nacional",
+        0.25
+      ],
+      [
+        "foreign",
+        "Universidad extranjera",
+        0.5
+      ]
+    ]
+  }
+}

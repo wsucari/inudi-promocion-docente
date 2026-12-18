@@ -1,0 +1,61 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# INUDI - Seguridad y privacidad
+.env
+.env.*
+!.env.example
+
+# Bases de datos privadas
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+
+# Documentos y copias de seguridad
+/storage/app/private/
+/storage/app/public/
+/storage/logs/
+/public/storage
+/backups/
+*.bak
+*.backup
+*.zip
+*.sql
+
+# Credenciales y llaves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+/auth.json
+
+# Dependencias
+/vendor/
+/node_modules/
+
